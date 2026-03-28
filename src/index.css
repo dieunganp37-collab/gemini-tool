@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 避免切换 Tab 时因纵向滚动条出现/消失导致 max-w 容器横向偏移 */
+html {
+  scrollbar-gutter: stable;
+}
